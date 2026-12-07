@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim - Çeşme Mimarlık</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Çeşme Mimarlık</h1>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="projeler.html">Projeler</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="iletisim.html">İletişim</a>
+        </nav>
+    </header>
+<main>
+    <!-- HERO -->
+    <section class="projects-hero">
+        <span>BİZE ULAŞIN</span>
+        <h1>İletişim</h1>
+        <p>
+            Projeleriniz, danışmanlık talepleriniz veya iş birliği fikirleriniz için
+            bizimle iletişime geçebilirsiniz.
+        </p>
+    </section>
+
+    <!-- İLETİŞİM ANA KARTI -->
+    <main class="contact-section">
+        <div class="contact-container">
+
+            <div class="contact-grid">
+
+                <!-- Sol Kolon: İletişim Bilgileri, Sosyal Medya ve İletişim Formu -->
+                <div class="contact-info-panel">
+                    <span class="sub-badge">OFİSİMİZ</span>
+                    <h2>Bir Kahve Eşliğinde Projenizi Konuşalım</h2>
+                    <p class="contact-desc">
+                        Hayalinizdeki mekanı gerçeğe dönüştürmek için profesyonel mimari ekibimizle yanınızdayız.
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="item-icon">📍</span>
+                            <div>
+                                <h4>Adres</h4>
+                                <p>Hürriyet, Simit Sokak, Büyükçekmece / İstanbul</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="item-icon">📞</span>
+                            <div>
+                                <h4>Telefon</h4>
+                                <p><a href="tel:+905466675678">0546 667 56 78</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="item-icon">✉</span>
+                            <div>
+                                <h4>E-Posta</h4>
+                                <p><a href="mailto:info@cesmemimarlik.com">info@cesmemimarlik.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Instagram Butonu / Linki -->
+                    <div class="social-links-area">
+                        <a href="https://instagram.com/cesme_mimarlik" target="_blank" rel="noopener noreferrer" class="instagram-btn">
+                            <svg class="insta-icon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                            <span>Instagram'da Takip Edin</span>
+                        </a>
+                    </div>
+
+                    <!-- İLETİŞİM FORMU -->
+                    <form id="contactForm" class="contact-form" novalidate>
+                        <h3>Proje Talep Formu</h3>
+
+                        <div class="form-group">
+                            <label for="nameInput">Ad Soyad</label>
+                            <input type="text" id="nameInput" name="name" placeholder="Adınız ve soyadınız">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailInput">E-Posta Adresi</label>
+                            <input type="email" id="emailInput" name="email" placeholder="ornek@mail.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phoneInput">Telefon (İsteğe Bağlı)</label>
+                            <input type="tel" id="phoneInput" name="phone" placeholder="05XX XXX XX XX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="messageInput">Mesajınız</label>
+                            <textarea id="messageInput" name="message" rows="4" placeholder="Projeniz veya talebiniz hakkında kısa bilgi verin..."></textarea>
+                        </div>
+
+                        <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+
+                        <button type="submit" class="form-submit-btn">Mesaj Gönder</button>
+                    </form>
+                </div>
+
+                <!-- Sağ Kolon: Görseller (Ofis & Harita) -->
+                <div class="contact-visuals">
+                    <div class="visual-card">
+                        <img src="images/discephe.jpeg" alt="Ofis Alanımız">
+                    </div>
+                    <div class="visual-card">
+                        <img src="images/harita1.jpeg" alt="Ofis Konumu">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+</main>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>
+                    <span class="logo-white">Çeşme</span>
+                    <span class="logo-gold">Mimarlık</span>
+                </h3>
+                <p>
+                    Modern, estetik ve sürdürülebilir yaşam
+                    alanları tasarlıyoruz.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Hızlı Menü</h4>
+                <a href="index.html">Ana Sayfa</a>
+                <a href="projeler.html">Projeler</a>
+                <a href="hakkimizda.html">Hakkımızda</a>
+                <a href="iletisim.html">İletişim</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>İletişim</h4>
+                <p>📍 İstanbul, Türkiye</p>
+                <p>📞 +90 546 667 56 78</p>
+                <p>✉ info@cesmemimarlik.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Çeşme Mimarlık | Tüm Hakları Saklıdır.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const contactForm = document.getElementById("contactForm");
+            const nameInput = document.getElementById("nameInput");
+            const emailInput = document.getElementById("emailInput");
+            const phoneInput = document.getElementById("phoneInput");
+            const messageInput = document.getElementById("messageInput");
+            const feedback = document.getElementById("formFeedback");
+
+            function showFeedback(text, type) {
+                feedback.textContent = text;
+                feedback.className = "form-feedback " + type;
+            }
+
+            contactForm.addEventListener("submit", (e) => {
+                e.preventDefault();
+
+                const nameVal = nameInput.value.trim();
+                const emailVal = emailInput.value.trim();
+                const phoneVal = phoneInput.value.trim();
+                const messageVal = messageInput.value.trim();
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+                if (nameVal.length < 2) {
+                    showFeedback("Lütfen geçerli bir ad soyad girin.", "error");
+                    nameInput.focus();
+                    return;
+                }
+
+                if (!emailPattern.test(emailVal)) {
+                    showFeedback("Lütfen geçerli bir e-posta adresi girin (örnek: ad@site.com).", "error");
+                    emailInput.focus();
+                    return;
+                }
+
+                if (phoneVal !== "" && phoneVal.replace(/\D/g, "").length < 10) {
+                    showFeedback("Lütfen telefon numarasını en az 10 haneli girin.", "error");
+                    phoneInput.focus();
+                    return;
+                }
+
+                if (messageVal.length < 10) {
+                    showFeedback("Lütfen en az 10 karakterlik bir mesaj yazın.", "error");
+                    messageInput.focus();
+                    return;
+                }
+
+                showFeedback("Mesajınız başarıyla alındı. En kısa sürede sizinle iletişime geçeceğiz.", "success");
+                contactForm.reset();
+            });
+        });
+    </script>
+</body>
+</html>
